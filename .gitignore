@@ -1,0 +1,20 @@
+# Vivado / XSim
+*.jou
+*.log
+*.str
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.srcs/sources_1/ip/
+*.srcs/sources_1/bd/
+*.xpr
+*.xcix
+*.dcp
+*.hdf
+*.bit
+
+# OS
+.DS_Store
+Thumbs.db
